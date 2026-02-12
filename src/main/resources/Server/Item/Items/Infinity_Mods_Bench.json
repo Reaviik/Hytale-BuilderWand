@@ -1,0 +1,130 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Infinity_Mods_Bench.name",
+    "Description": "server.items.Infinity_Mods_Bench.description"
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 4,
+        "ResourceTypeId": "Wood_Trunk"
+      },
+      {
+        "Quantity": 3,
+        "ResourceTypeId": "Rock"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Categories": [
+          "Tools"
+        ],
+        "Id": "Fieldcraft"
+      }
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Infinity_Mods_Bench.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Resources/Blocks/Benches/Infinity_Mods_Bench.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Blocks/Benches/Infinity_Mods_Bench_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Infinity_Mods_Bench_Box",
+    "VariantRotation": "NESW",
+    "Bench": {
+      "Type": "Crafting",
+      "Categories": [
+        {
+          "Id": "Workbench_Extra_Chests",
+          "Icon": "Icons/CraftingCategories/Fieldcraft/Extra_Chests_Copper.png",
+          "Name": "server.benchCategories.Infinity_Mods_Bench.chests"
+        },
+        {
+          "Id": "Workbench_AgriTale",
+          "Icon": "Icons/CraftingCategories/Fieldcraft/AGT_Ingredient_Copper_Essence.png",
+          "Name": "server.benchCategories.Infinity_Mods_Bench.Essences"
+        },
+        {
+          "Id": "Workbench_BuilderWands",
+          "Icon": "Icons/CraftingCategories/Fieldcraft/BuilderWands_Copper_Wand.png",
+          "Name": "server.benchCategories.Infinity_Mods_Bench.BuilderWands"
+        },
+        {
+          "Id": "Workbench_Collectors",
+          "Icon": "Icons/CraftingCategories/Fieldcraft/Infinity_Nexus_Collector.png",
+          "Name": "server.benchCategories.Infinity_Mods_Bench.Collectors"
+        },
+        {
+          "Id": "Workbench_OreMiner",
+          "Icon": "Icons/CraftingCategories/Fieldcraft/Infinity_Nexus_OreMiner.png",
+          "Name": "server.benchCategories.Infinity_Mods_Bench.OreMiner"
+        }
+      ],
+      "LocalOpenSoundEventId": "SFX_Workbench_Open",
+      "LocalCloseSoundEventId": "SFX_Workbench_Close",
+      "CompletedSoundEventId": "SFX_Workbench_Craft",
+      "FailedSoundEventId": "SFX_Generic_Crafting_Failed",
+      "BenchUpgradeSoundEventId": "SFX_Workbench_Upgrade_Start_Default",
+      "BenchUpgradeCompletedSoundEventId": "SFX_Workbench_Upgrade_Complete_Default",
+      "Id": "Infinity_Mods_Bench"
+    },
+    "State": {
+      "Id": "crafting",
+      "Definitions": {
+        "CraftCompleted": {
+          "CustomModelAnimation": "Resources/Blocks/Benches/Infinity_Mods_Bench_Crafting.blockyanim",
+          "Looping": true
+        },
+        "CraftCompletedInstant": {
+          "CustomModelAnimation": "Resources/Blocks/Benches/Workbench_Crafting.blockyanim"
+        }
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "ParticleColor": "#6e4a2f",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full",
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.42,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      1,
+      -18
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Bench"
+    ]
+  },
+  "MaxStack": 1,
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

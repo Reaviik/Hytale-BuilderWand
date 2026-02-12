@@ -1,0 +1,96 @@
+benchCategories.Infinity_Mods_Bench.chests=Baús Extras
+benchCategories.Infinity_Mods_Bench.Essences=Agricultura
+benchCategories.Infinity_Mods_Bench.BuilderWands=Varinhas de Construção
+benchCategories.Infinity_Mods_Bench.Collectors=Coletores de Itens
+benchCategories.Infinity_Mods_Bench.OreMiner=Mineradora
+
+items.Infinity_Mods_Bench.name=Bancada de Artezanato Simples
+items.Infinity_Mods_Bench.description=Pode ser usada para craftar itens dos mods da Infinity
+
+items.Infinity_Nexus_BuildersWands_Wand_Copper.name=Varinha de Construção de Cobre
+items.Infinity_Nexus_BuildersWands_Wand_Iron.name=Varinha de Construção de Ferro
+items.Infinity_Nexus_BuildersWands_Wand_Gold.name=Varinha de Construção de Ouro
+items.Infinity_Nexus_BuildersWands_Wand_Bronze.name=Varinha de Construção de Bronze
+items.Infinity_Nexus_BuildersWands_Wand_Cobalt.name=Varinha de Construção de Cobalto
+items.Infinity_Nexus_BuildersWands_Wand_Thorium.name=Varinha de Construção de Thorium
+items.Infinity_Nexus_BuildersWands_Wand_Silver.name=Varinha de Construção de Prata
+items.Infinity_Nexus_BuildersWands_Wand_Adamantite.name=Varinha de Construção de Adamantite
+items.Infinity_Nexus_BuildersWands_Wand_Onyxium.name=Varinha de Construção de Onyxium
+items.Infinity_Nexus_BuildersWands_Wand_Prisma.name=Varinha de Construção de Prisma
+items.Infinity_Nexus_BuildersWands_Wand_Mithril.name=Varinha de Construção de Mithril
+items.Infinity_Nexus_BuildersWands_SymmetryWand.name=Varinha de Simetria
+items.Infinity_Nexus_BuildersWands_ReplaceWand.name=Varinha de Substituição
+
+items.Infinity_Nexus_BuildersWands_Wand_Copper.description=Máximo: 8
+items.Infinity_Nexus_BuildersWands_Wand_Iron.description=Máximo: 12
+items.Infinity_Nexus_BuildersWands_Wand_Gold.description=Máximo: 16
+items.Infinity_Nexus_BuildersWands_Wand_Bronze.description=Máximo: 24
+items.Infinity_Nexus_BuildersWands_Wand_Cobalt.description=Máximo: 32
+items.Infinity_Nexus_BuildersWands_Wand_Thorium.description=Máximo: 48
+items.Infinity_Nexus_BuildersWands_Wand_Silver.description=Máximo: 64
+items.Infinity_Nexus_BuildersWands_Wand_Adamantite.description=Máximo: 96
+items.Infinity_Nexus_BuildersWands_Wand_Onyxium.description=Máximo: 128
+items.Infinity_Nexus_BuildersWands_Wand_Prisma.description=Máximo: 156
+items.Infinity_Nexus_BuildersWands_Wand_Mithril.description=Máximo: 256
+items.Infinity_Nexus_BuildersWands_SymmetryWand.description=Pode replicar os blocos colocados na direção oposta à posição definida até 8 vezes.
+items.Infinity_Nexus_BuildersWands_ReplaceWand.description=Pode substituir os blocos do mundo pelo(s) blocos selecionados.
+
+message.Infinity_Nexus_BuildersWands.placed_blocks=[Varinha de Construção] %d blocos colocados %s
+message.Infinity_Nexus_BuildersWands.only_players=Apenas jogadores podem usar este comando.
+message.Infinity_Nexus_BuildersWands.current_blocks=[Varinha de Construção] Blocos atuais: %s (Total: %d)
+message.Infinity_Nexus_BuildersWands.no_blocks_selected_cmd=[Varinha de Construção] Nenhum bloco selecionado. Segure um bloco e use /wandselect para adicionar.
+message.Infinity_Nexus_BuildersWands.added_block=[Varinha de Construção] Bloco adicionado: %s (Total: %d blocos)
+message.Infinity_Nexus_BuildersWands.blocks_cleared=[Varinha de Construção] Seleção de blocos limpa.
+message.Infinity_Nexus_BuildersWands.max_blocks_limit=[Varinha de Construção] Máximo de %d blocos permitidos. Usando os primeiros %d blocos.
+message.Infinity_Nexus_BuildersWands.merge_success=[Varinha de Construção] Adicionados %d blocos do hotbar%s%e.
+message.Infinity_Nexus_BuildersWands.showing_blocks=[Varinha de Construção] Blocos: %s
+message.Infinity_Nexus_BuildersWands.showing_first_blocks=[Varinha de Construção] Mostrando os primeiros %s de %s blocos: %d
+message.Infinity_Nexus_BuildersWands.no_blocks_found_wands=[Varinha de Construção] Encontradas %d varinha(s) mas nenhum bloco no hotbar.
+message.Infinity_Nexus_BuildersWands.no_blocks_found=[Varinha de Construção] Nenhum bloco encontrado no hotbar.
+
+message.Infinity_Nexus_BuildersWands.invalid_multiplier_range=[Builders Wand] Multiplicador inválido! Use um valor entre %min% e %max%.
+message.Infinity_Nexus_BuildersWands.symmetry_multiplier_cleared=[Builders Wand] Multiplicador de simetria removido.
+message.Infinity_Nexus_BuildersWands.symmetry_multiplier_updated=[Builders Wand] Multiplicador de simetria alterado de %old% para %new%.
+message.Infinity_Nexus_BuildersWands.symmetry_multiplier_set=[Builders Wand] Multiplicador de simetria definido para %multiplier%.
+message.Infinity_Nexus_BuildersWands.symmetry_no_position_warning=[Builders Wand] Você precisa definir uma posição central primeiro!
+message.Infinity_Nexus_BuildersWands.symmetry_info_with_pos=[Builders Wand] Posição: (%x%, %y%, %z%) | Multiplicador: %multiplier%x | Alcance: %range% blocos
+message.Infinity_Nexus_BuildersWands.symmetry_pos_set=[Builders Wand] Posição central definida para (%x%, %y%, %z%) com multiplicador %size%.
+
+message.Infinity_Nexus_BuildersWands.symmetry_no_center=[Builders Wand] Você precisa definir uma posição central primeiro! Use /symmetrypos
+message.Infinity_Nexus_BuildersWands.symmetry_no_multiplier=[Builders Wand] Você precisa definir um multiplicador! Use /symmetrysize [1-8]
+message.Infinity_Nexus_BuildersWands.symmetry_too_far=[Builders Wand] Muito longe do centro! Distância: %distance% blocos (máximo: %max%)
+message.Infinity_Nexus_BuildersWands.symmetry_placed=[Builders Wand] Colocados %count% blocos (multiplicador %multiplier%x) em torno do centro (%center_x%, %center_z%)
+
+message.Infinity_Nexus_BuildersWands.not_allowed_block=[Builders Wand] Bloco não permitido: %s
+message.Infinity_Nexus_BuildersWands.no_inventory_blocks=[Builders Wand] Você não tem nenhum destes blocos no inventário: %s
+message.Infinity_Nexus_BuildersWands.not_allowed_this_block=[Builders Wand] Este bloco não é permitido pela sua wand
+message.Infinity_Nexus_BuildersWands.no_fallback_blocks=[Builders Wand] Você não tem blocos "%s" no inventário
+message.Infinity_Nexus_BuildersWands.not_enough_blocks=[Builders Wand] Blocos insuficientes! Necessários: %needed%x %block% | Disponíveis: %available%
+message.Infinity_Nexus_BuildersWands.durability_broken=[Builders Wand] Sua wand quebrou!
+message.Infinity_Nexus_BuildersWands.undo_success=[Builders Wand] Desfeitos %s blocos (%d/%e)
+message.Infinity_Nexus_BuildersWands.undo_no_blocks=[Builders Wand] Nenhum bloco para desfazer (%d/%e)
+
+message.Infinity_Nexus_BuildersWands.symmetry_cleared=[Builders Wand] Configuração de simetria removida.
+message.Infinity_Nexus_BuildersWands.symmetry_updated=[Builders Wand] Tamanho de simetria alterado de %old% para %new%.
+message.Infinity_Nexus_BuildersWands.symmetry_set=[Builders Wand] Tamanho de simetria definido para %size%.
+message.Infinity_Nexus_BuildersWands.current_symmetry=[Builders Wand] Tamanho de simetria atual: %size%.
+message.Infinity_Nexus_BuildersWands.invalid_size_range=[Builders Wand] Tamanho inválido! Use um valor entre %min% e %max%.
+
+message.Infinity_Nexus_BuildersWands.no_permission=Você não tem permissão para construir aqui!
+message.Infinity_Nexus_BuildersWands.cannot_undo_here=Você não tem permissão para construir aqui!
+
+message.Infinity_Nexus_BuildersWands.replacer_no_target=[Builders Wand] Nenhum bloco alvo encontrado!
+message.Infinity_Nexus_BuildersWands.replacer_invalid_block=[Builders Wand] Bloco inválido!
+message.Infinity_Nexus_BuildersWands.replacer_protected_block=[Builders Wand] Não pode substituir %s (na lista negra)!
+message.Infinity_Nexus_BuildersWands.replacer_no_blocks_configured=[Builders Wand] Nenhum bloco de substituição configurado! Clique em blocos com a varinha para adicioná-los.
+message.Infinity_Nexus_BuildersWands.replacer_no_replacement_blocks=[Builders Wand] Nenhum bloco de substituição válido disponível ou todos estão na lista negra.
+message.Infinity_Nexus_BuildersWands.replacer_no_inventory_blocks=[Builders Wand] Você não tem nenhum %s no seu inventário!
+message.Infinity_Nexus_BuildersWands.replacer_no_blocks_found=[Builders Wand] Nenhum bloco correspondente encontrado para substituir.
+message.Infinity_Nexus_BuildersWands.replacer_failed=[Builders Wand] Falha ao substituir qualquer bloco.
+message.Infinity_Nexus_BuildersWands.replacer_success=[Builders Wand] Substituiu %replaced% blocos de %from% para %to%
+message.Infinity_Nexus_BuildersWands.replacer_undo_success=[Builders Wand] Desfez: Restaurou %count% blocos de %from% para %to%
+message.Infinity_Nexus_BuildersWands.replacer_undo_no_blocks=[Builders Wand] Nenhum bloco pôde ser restaurado (permissões ou blocos alterados).
+message.Infinity_Nexus_BuildersWands.replacer_nothing_to_undo=[Builders Wand] Nada para desfazer.
+message.Infinity_Nexus_BuildersWands.added_replacement_block=[Builders Wand] Bloco %s adicionado à lista de substituição (Total: %d)
+message.Infinity_Nexus_BuildersWands.removed_replacement_block=[Builders Wand] Bloco %s removido da lista de substituição (Total: %d)
+message.Infinity_Nexus_BuildersWands.already_replacement_block=[Builders Wand] Bloco %s já está na lista de substituição!

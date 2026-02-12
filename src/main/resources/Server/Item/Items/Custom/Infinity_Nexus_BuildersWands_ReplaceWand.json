@@ -1,0 +1,79 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Infinity_Nexus_BuildersWands_ReplaceWand.name",
+    "Description": "server.items.Infinity_Nexus_BuildersWands_ReplaceWand.description"
+  },
+  "Categories": [
+    "Items.Tools"
+  ],
+  "Icon": "Icons/ItemsGenerated/Infinity_Nexus_BuildersWands_ReplaceWand.png",
+  "Quality": "Legendary",
+  "ItemLevel": 20,
+  "Model": "Items/Custom/Infinity_Nexus_BuildersWands.blockymodel",
+  "Texture": "Items/Custom/Infinity_Nexus_BuildersWands_ReplaceWand.png",
+  "PlayerAnimationsId": "Wand",
+  "MaxStack": 1,
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Rock_Gem_Diamond",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Fire_Essence",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Infinity_Mods_Bench",
+        "Type": "Crafting",
+        "RequiredTierLevel": 0,
+        "Categories": [
+          "Workbench_BuilderWands"
+        ]
+      }
+    ]
+  },
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "ReplacerProcessor",
+          "RunTime": 0.1
+        }
+      ],
+      "Cooldown": {
+        "Cooldown": 0.15
+      }
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      42,
+      59,
+      327
+    ],
+    "Translation": [
+      -17,
+      -17
+    ]
+  },
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Tags": {
+    "Type": [
+      "Tool"
+    ],
+    "Family": [
+      "Wand"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Weapons_Wand",
+  "Animation": "Items/Custom/animation.blockyanim"
+}
