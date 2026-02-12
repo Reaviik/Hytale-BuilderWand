@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.infinity.nexus"
-version = "1.1.1"
+version = "1.1.2"
 val javaVersion = 25
 
 val appData = System.getenv("APPDATA") ?: (System.getenv("HOME") + "/.var/app/com.hypixel.HytaleLauncher/data")

@@ -91,6 +91,7 @@ message.Infinity_Nexus_BuildersWands.replacer_success=[Builders Wand] Replaced %
 message.Infinity_Nexus_BuildersWands.replacer_undo_success=[Builders Wand] Undo: Restored %count% blocks from %from% to %to%
 message.Infinity_Nexus_BuildersWands.replacer_undo_no_blocks=[Builders Wand] No blocks could be restored (permissions or blocks changed).
 message.Infinity_Nexus_BuildersWands.replacer_nothing_to_undo=[Builders Wand] Nothing to undo.
+message.Infinity_Nexus_BuildersWands.replacer_no_valid_blocks=[Builders Wand] No valid blocks.
 message.Infinity_Nexus_BuildersWands.added_replacement_block=[Builders Wand] Block %s added to replacement list (Total: %d)
 message.Infinity_Nexus_BuildersWands.removed_replacement_block=[Builders Wand] Block %s removed from replacement list (Total: %d)
 message.Infinity_Nexus_BuildersWands.already_replacement_block=[Builders Wand] Block %s is already in the replacement list!

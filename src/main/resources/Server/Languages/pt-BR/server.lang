@@ -91,6 +91,7 @@ message.Infinity_Nexus_BuildersWands.replacer_success=[Builders Wand] Substituiu
 message.Infinity_Nexus_BuildersWands.replacer_undo_success=[Builders Wand] Desfez: Restaurou %count% blocos de %from% para %to%
 message.Infinity_Nexus_BuildersWands.replacer_undo_no_blocks=[Builders Wand] Nenhum bloco pôde ser restaurado (permissões ou blocos alterados).
 message.Infinity_Nexus_BuildersWands.replacer_nothing_to_undo=[Builders Wand] Nada para desfazer.
+message.Infinity_Nexus_BuildersWands.replacer_no_valid_blocks=[Builders Wand] Nenhum bloco válido.
 message.Infinity_Nexus_BuildersWands.added_replacement_block=[Builders Wand] Bloco %s adicionado à lista de substituição (Total: %d)
 message.Infinity_Nexus_BuildersWands.removed_replacement_block=[Builders Wand] Bloco %s removido da lista de substituição (Total: %d)
 message.Infinity_Nexus_BuildersWands.already_replacement_block=[Builders Wand] Bloco %s já está na lista de substituição!
